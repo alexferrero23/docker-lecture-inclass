@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  deleteme3:
+    build: .
+    volumes:
+      - deleteme-v2:/data-folder/
+    stdin_open: true
+    tty: true
+    
+volumes:
+  deleteme-v2:
